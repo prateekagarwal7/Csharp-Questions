@@ -1,5 +1,7 @@
 ﻿
 using C__Interview_Practise.Models;// its a method to keep one set of classes different from other set of classes
+using System.Collections;
+
 //using A = C__Interview_Practise.Models // alias in namespace
 using System.Diagnostics.CodeAnalysis;
 using System.Runtime.CompilerServices;
@@ -110,11 +112,23 @@ class Program
         {
             Console.WriteLine(ls[i]);
         }
-        lang.genericex<int>(10);// calling of generic method
+        int vari = lang.genericex<int>(10);// calling of generic method
+        Hashtable ht = new Hashtable();
+        ht.Add("ONE", 1);
+        ht.Add("Two", 2);
+        foreach (DictionaryEntry e in ht)
+        {
+            Console.WriteLine($"{e.Key}:{e.Value}");
+        }
+        int boxing = 10;
+        Object obj1 = boxing;
+        Console.WriteLine(obj1);
+        Object obj2 = "hello";
+        Console.WriteLine((string)obj2);
         Console.ReadLine();
 
         //this is query format
-        var r = from ls in list where ls.Contains("my") select ls;
+        //var r = from ls in list where ls.Contains("my") select ls;
 
 
     }

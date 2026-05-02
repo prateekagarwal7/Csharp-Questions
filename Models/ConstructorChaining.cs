@@ -25,6 +25,7 @@ namespace C__Interview_Practise.Models
         public T genericex<T>(T vari)
         {
             Console.WriteLine(vari);// this is how generic method are made-> it allow developer to make a class or function that may work with any data type, hence allowing code reusability and it detects error at compile time and avoid the over burden of boxing and unboxing
+            return vari;
         }
     }
     class indianlanguage:language
