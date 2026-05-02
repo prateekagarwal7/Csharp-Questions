@@ -2,6 +2,7 @@
 using C__Interview_Practise.Models;// its a method to keep one set of classes different from other set of classes
 //using A = C__Interview_Practise.Models // alias in namespace
 using System.Diagnostics.CodeAnalysis;
+using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices.ComTypes;
 using System.Security.Cryptography.X509Certificates;
 using System.Text;
@@ -101,7 +102,19 @@ class Program
         s += "world";
         Console.WriteLine(s);
 
+        // Linq // language integrated query it is special feature of .NET that allows us to sort, refactor, aggregate, and filter data source that many be entity, sql , xml
+        List<string> list = new List<string> { "this is my laptop", "this is my company", "this is hyderabad"};
+        List<string> ls = list.Where(t=>t.Contains("my")).Select(l=>l).ToList();// this is method format
+        Console.WriteLine(ls.Count);
+        for (int i = 0;i < ls.Count;i++)
+        {
+            Console.WriteLine(ls[i]);
+        }
+        lang.genericex<int>(10);// calling of generic method
+        Console.ReadLine();
 
+        //this is query format
+        var r = from ls in list where ls.Contains("my") select ls;
 
 
     }
