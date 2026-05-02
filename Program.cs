@@ -125,6 +125,12 @@ class Program
         Console.WriteLine(obj1);
         Object obj2 = "hello";
         Console.WriteLine((string)obj2);
+        int[] ar = new int[3];//fixed size
+        ar[0] = 1;
+        ar[1] = 2;
+        ArrayList arr = new ArrayList();//dynamic size
+        arr.Add(null);
+        arr.Add("string");
         Console.ReadLine();
 
         //this is query format
